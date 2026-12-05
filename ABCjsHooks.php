@@ -13,7 +13,7 @@ class ABCjsHooks {
     return <<<HTML
 <div class="abcjs-container">
   <pre id="$id" class="abcjs-raw" style="display:none;">$escaped</pre>
-  <div id="${id}_rendered" class="abcjs-rendered"></div>
+  <div id="{$id}_rendered" class="abcjs-rendered"></div>
 </div>
 HTML;
   }
